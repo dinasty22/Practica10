@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>formulario</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+<body>
+  <h1>Formulario de una persona</h1>
+
+  <div class="formulario">
+    <input type="hidden" id="id">
+    <label>Nombre</label>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Correo electronico">
+
+    <div class="botones">
+      <button id="btnGuardar">Guardar</button>
+      <button id="btnActualizar">Actualizar</button>
+      <button id="btnLimpiar">Limpiar</button>
+    </div>
+  </div>
+
+  <h2>Registros</h2>
+  <table id="tabla">
+    <thead>
+      <tr><th>ID</th><th>Nombre</th><th>Email</th><th>Acciones</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <pre id="salida"></pre>
+
+    <footer class="footer">
+    <p>Formulario de Persona | Proyecto academico</p>
+    <p>&copy; 2025 - Todos los derechos reservados</p>
+</footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
